@@ -1,0 +1,10 @@
+# Visual Studio user and workspace files
+.vs/
+.tags
+
+# .NET build output
+**/bin/
+**/obj/
+
+# Generated installer binaries
+Instalador/
